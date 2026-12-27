@@ -1,0 +1,26 @@
+{
+  "chapter": 20,
+  "title": "Wallets, Custody, and Key Rotation",
+  "part": "Part V - Migration Strategies and Playbooks",
+  "figures": [
+    {
+      "id": "fig-20-1",
+      "file_stem": "fig-20-1-exposure-triage-and-sweep-flow",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-20-2",
+      "file_stem": "fig-20-2-exchange-tiered-custody-migration",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

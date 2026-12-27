@@ -1,0 +1,26 @@
+{
+  "chapter": 24,
+  "title": "A Chain Readiness Assessment Rubric",
+  "part": "Part VI - Case Studies: The Blockchain Industry, Chain by Chain",
+  "figures": [
+    {
+      "id": "fig-24-1",
+      "file_stem": "fig-24-1-five-pillar-readiness-rubric",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-24-2",
+      "file_stem": "fig-24-2-dated-chain-readiness-heatmap",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

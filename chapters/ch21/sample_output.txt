@@ -1,0 +1,26 @@
+=== SUNSET SCHEDULE CHECKPOINTS ===
+  Block   999,000: PRE_ACTIVATION
+  Block 1,050,000: PHASE_0_OPT_IN_SOFT_FORK
+  Block 1,200,000: PHASE_A_NO_NEW_LEGACY_OUTPUTS
+  Block 1,300,000: PHASE_B_CLASSICAL_FREEZE_AND_RECOVERY
+
+=== POST-FREEZE RECOVERY CLASSIFICATION (1,000,000-unit model) ===
+  Early P2PK (2009-2010 era)         | Total: 170,000 | Migrated:   8,500 | Frozen: 161,500 | Path: unrecoverable_raw_p2pk
+  Exposed HD Legacy (reused/EOA)     | Total: 250,000 | Migrated: 180,000 | Frozen:  70,000 | Path: zk_stark_hd_seed_only
+  Unspent Hashed Legacy (P2WPKH)     | Total: 380,000 | Migrated: 323,000 | Frozen:  57,000 | Path: commit_reveal_or_stark
+  Upgradable Smart Accounts          | Total: 120,000 | Migrated: 114,000 | Frozen:   6,000 | Path: already_pq_safe
+  Native PQ Outputs                  | Total:  80,000 | Migrated:  80,000 | Frozen:       0 | Path: already_pq_safe
+
+=== SUMMARY AT PHASE B FLAG-DAY ===
+  Migrated voluntarily before freeze : 705,500 (70.5%)
+  Frozen -> already_pq_safe          :   6,000 (0.6%)
+  Frozen -> commit_reveal_or_stark   :  57,000 (5.7%)
+  Frozen -> zk_stark_hd_seed_only    :  70,000 (7.0%)
+  Frozen -> unrecoverable_raw_p2pk   : 161,500 (16.2%)
+
+=== GOVERNANCE & CHAIN-SPLIT SCENARIOS ===
+  Broad Consensus (Planned Soft Fork)    -> SMOOTH_ACTIVATION (Risk: LOW)
+  Minority Miner Holdout + LOT=True      -> UASF_CONTENTIOUS_SPLIT_RISK (Risk: HIGH)
+  Off-Chain Kingmaker Divergence         -> ECONOMIC_GRAVITY_CONFLICT (Risk: CRITICAL)
+
+[exit code: 0]

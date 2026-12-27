@@ -1,0 +1,17 @@
+=== Post-Quantum Chain Readiness Rubric (Snapshot: 2026-12-27) ===
+Chain      Exp Rdm Std Tlg Gov | Tot | Raw -> Eff | Capped? | Weakest
+---------------------------------------------------------------------
+QRL         18  18  17  10  13 |  76 | T 3 -> T 3 | no      | tooling (10/20, T2)
+Algorand    13  16  14  11  14 |  68 | T 3 -> T 3 | no      | tooling (11/20, T2)
+Sui         12  15  15  10  13 |  65 | T 3 -> T 3 | no      | tooling (10/20, T2)
+NEAR        11  15  15  10  13 |  64 | T 3 -> T 3 | no      | tooling (10/20, T2)
+Aptos       12  15  16   9  14 |  66 | T 3 -> T 2 | YES     | tooling (9/20, T1)
+Ethereum     9  13  13  10  16 |  61 | T 3 -> T 2 | YES     | exposure (9/20, T1)
+Solana       7  11  13   9  12 |  52 | T 2 -> T 2 | no      | exposure (7/20, T1)
+Bitcoin      7   7  10   6   7 |  37 | T 1 -> T 1 | no      | tooling (6/20, T1)
+---------------------------------------------------------------------
+Tier 4 (Production PQ-Ready) count : 0
+Weakest-Link Capped chains         : Aptos, Ethereum
+Stale evidence (> 90d) chains     : 0
+
+[exit code: 0]

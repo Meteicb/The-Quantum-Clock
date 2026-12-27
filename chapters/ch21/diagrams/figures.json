@@ -1,0 +1,26 @@
+{
+  "chapter": 21,
+  "title": "Forks, Dormant Coins, and Governance",
+  "part": "Part V - Migration Strategies and Playbooks",
+  "figures": [
+    {
+      "id": "fig-21-1",
+      "file_stem": "fig-21-1-fork-activation-and-sunset-timeline",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-21-2",
+      "file_stem": "fig-21-2-dormant-coins-policy-and-recoverability",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

@@ -1,0 +1,26 @@
+{
+  "chapter": 5,
+  "title": "The Cryptography Blockchains Rely On",
+  "part": "Part II - The Quantum Threat to Blockchain Cryptography",
+  "figures": [
+    {
+      "id": "fig-5-1",
+      "file_stem": "fig-5-1-blockchain-crypto-stack",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-5-2",
+      "file_stem": "fig-5-2-signature-families-comparison",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

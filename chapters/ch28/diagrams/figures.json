@@ -1,0 +1,26 @@
+{
+  "chapter": 28,
+  "title": "Case Study: Custody, Exchanges, and Institutions",
+  "part": "Part VI - Case Studies: The Blockchain Industry, Chain by Chain",
+  "figures": [
+    {
+      "id": "fig-28-1",
+      "file_stem": "fig-28-1-institutional-custody-pq-bottleneck",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-28-2",
+      "file_stem": "fig-28-2-global-regulatory-pqc-timeline",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

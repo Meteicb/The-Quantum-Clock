@@ -1,0 +1,26 @@
+{
+  "chapter": 29,
+  "title": "A Practical Builder's Guide",
+  "part": "Part VII - Action, Strategy, and Roadmap",
+  "figures": [
+    {
+      "id": "fig-29-1",
+      "file_stem": "fig-29-1-builder-decision-tree",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-29-2",
+      "file_stem": "fig-29-2-four-phase-rollout-blueprint",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

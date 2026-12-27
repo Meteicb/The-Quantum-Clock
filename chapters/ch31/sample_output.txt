@@ -1,0 +1,36 @@
+================================================================================================
+CHAPTER 31 — ANALYTICAL SCENARIO & RISK-DISCOUNT SENSITIVITY MODEL (2026-2030)
+Snapshot: 2026-12-27 | Chain Scores: Ch 24 Rubric (37..76) | Analytical Stress Metric Only
+================================================================================================
+
+[S1] Orderly 2027-2030 Migration (Baseline) (Shock=1.00x | Gate=48m)
+------------------------------------------------------------------------------------------------
+Archetype                                      | Read. |  T1% | Inf% | Sens. |  Haircut | Mig(m) |  Buf(m)
+------------------------------------------------------------------------------------------------
+A1 Conservative Corporate / Sovereign-Style Treasury |  46.6 |   70 |   10 |  60.1 |   394 bp |   24.3 |   +23.7
+A2 Balanced Institutional Digital-Asset Fund   |  51.8 |   40 |    5 |  55.0 |   368 bp |   20.2 |   +27.8
+A3 Venture Infrastructure & Crypto-Agility Fund |  76.0 |    0 |   55 |  28.9 |    53 bp |   11.2 |   +36.8
+
+[S2] Governance-Delayed Repricing Shock (Shock=1.85x | Gate=36m)
+------------------------------------------------------------------------------------------------
+Archetype                                      | Read. |  T1% | Inf% | Sens. |  Haircut | Mig(m) |  Buf(m)
+------------------------------------------------------------------------------------------------
+A1 Conservative Corporate / Sovereign-Style Treasury |  46.6 |   70 |   10 |  77.9 |   727 bp |   24.3 |   +11.7
+A2 Balanced Institutional Digital-Asset Fund   |  51.8 |   40 |    5 |  71.3 |   680 bp |   20.2 |   +15.8
+A3 Venture Infrastructure & Crypto-Agility Fund |  76.0 |    0 |   55 |  37.5 |    88 bp |   11.2 |   +24.8
+
+[S3] Accelerated Logical-Qubit Milestone + Regulatory Crunch (Shock=2.50x | Gate=24m)
+------------------------------------------------------------------------------------------------
+Archetype                                      | Read. |  T1% | Inf% | Sens. |  Haircut | Mig(m) |  Buf(m)
+------------------------------------------------------------------------------------------------
+A1 Conservative Corporate / Sovereign-Style Treasury |  46.6 |   70 |   10 |  91.6 |   977 bp |   24.3 |    -0.3
+A2 Balanced Institutional Digital-Asset Fund   |  51.8 |   40 |    5 |  83.9 |   916 bp |   20.2 |    +3.8
+A3 Venture Infrastructure & Crypto-Agility Fund |  76.0 |    0 |   55 |  44.1 |    89 bp |   11.2 |   +12.8
+
+--- SENSITIVITY CHECK: CUSTODY HYGIENE EFFECT ON A1 IN S2 ---
+  Hygiene=0.30 -> Sensitivity= 86.4 | Net Haircut=1236 bp | Mig=28.8m | Buffer= +7.2m
+  Hygiene=0.60 -> Sensitivity= 81.3 | Net Haircut= 931 bp | Mig=26.1m | Buffer= +9.9m
+  Hygiene=0.80 -> Sensitivity= 77.9 | Net Haircut= 727 bp | Mig=24.3m | Buffer=+11.7m
+  Hygiene=0.95 -> Sensitivity= 75.4 | Net Haircut= 575 bp | Mig=23.0m | Buffer=+13.0m
+
+[exit code: 0]

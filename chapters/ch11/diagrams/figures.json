@@ -1,0 +1,26 @@
+{
+  "chapter": 11,
+  "title": "Hash-Based Signatures: SLH-DSA, LMS, and XMSS",
+  "part": "Part III - Post-Quantum Cryptography",
+  "figures": [
+    {
+      "id": "fig-11-1",
+      "file_stem": "fig-11-1-stateful-vs-stateless-hbs",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-11-2",
+      "file_stem": "fig-11-2-hbs-size-speed-tradeoff",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

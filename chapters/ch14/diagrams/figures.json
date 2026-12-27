@@ -1,0 +1,26 @@
+{
+  "chapter": 14,
+  "title": "Accounts, Addresses, and Transactions",
+  "part": "Part IV - Building a Post-Quantum Blockchain from Scratch",
+  "figures": [
+    {
+      "id": "fig-14-1",
+      "file_stem": "fig-14-1-tx-byte-anatomy",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-14-2",
+      "file_stem": "fig-14-2-multisig-vs-threshold-scaling",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

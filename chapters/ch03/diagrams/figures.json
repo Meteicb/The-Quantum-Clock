@@ -1,0 +1,26 @@
+{
+  "chapter": 3,
+  "title": "Benefits and Risks of Quantum Computing",
+  "part": "Part I - Understanding the Quantum World",
+  "figures": [
+    {
+      "id": "fig-3-1",
+      "file_stem": "fig-3-1-benefits-vs-risks",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-3-2",
+      "file_stem": "fig-3-2-hndl-mosca-timeline",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

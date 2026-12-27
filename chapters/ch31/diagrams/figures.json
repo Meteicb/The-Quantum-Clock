@@ -1,0 +1,26 @@
+{
+  "chapter": 31,
+  "title": "The Investor and Strategist View (2026-2030)",
+  "part": "Part VII - Action, Strategy, and Roadmap",
+  "figures": [
+    {
+      "id": "fig-31-1",
+      "file_stem": "fig-31-1-physics-vs-market-repricing-clock",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-31-2",
+      "file_stem": "fig-31-2-pq-value-accrual-risk-matrix",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

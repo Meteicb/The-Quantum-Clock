@@ -1,0 +1,21 @@
+BITCOIN OUTPUT-SCRIPT & WITNESS-WEIGHT INSPECTOR (4 MWU BLOCK LIMIT)
+================================================================================================================
+Output / Scheme                      SPK  Base    Wit      WU    vB  Tx/Blk   TPS  Long-Range         Short-Range
+----------------------------------------------------------------------------------------------------------------
+P2PK (2009 uncompressed)             67B  276B     0B    1104   276   3,622  6.04  YES (permanent)    YES
+P2WPKH (SegWit v0)                   22B  113B   110B     562   141   7,115 11.86  NO (unless reused) YES (mempool)
+P2TR key-path (BIP-341)              34B  137B    68B     616   154   6,491 10.82  YES (Q on-chain!)  YES (mempool)
+P2MR classical (BIP-360, d=0)        34B  137B   105B     653   164   6,124 10.21  NO (protected)     YES (mempool)
+P2MR + SHRINCS stateful (BIP-363)    34B  137B   591B    1139   285   3,510  5.85  NO (protected)     NO (SHA-256 PQ)
+P2MR + FN-DSA-512 (Falcon)           34B  137B  1576B    2124   531   1,882  3.14  NO (protected)     NO (lattice PQ)
+P2MR + ML-DSA-65 (FIPS 204)          34B  137B  5275B    5823  1456     686  1.14  NO (protected)     NO (lattice PQ)
+P2MR + SHRINCS stateless (BIP-363)   34B  137B  5820B    6368  1592     627  1.04  NO (protected)     NO (SHA-256 PQ)
+P2MR + SLH-DSA-128s (FIPS 205)       34B  137B  7899B    8447  2112     473  0.79  NO (protected)     NO (hash PQ)
+----------------------------------------------------------------------------------------------------------------
+P2TR -> P2MR (classical, depth=0) weight delta: +37 WU (+6.0%) to eliminate long-range key-path exposure.
+Capacity ratios vs P2WPKH (7,115 tx/blk):
+  - P2MR + SHRINCS stateful  : 3,510 tx/blk (49.3% of P2WPKH capacity)
+  - P2MR + SHRINCS stateless : 627 tx/blk (8.8% of P2WPKH capacity)
+  - P2MR + SLH-DSA-128s      : 473 tx/blk (6.7% of P2WPKH capacity)
+
+[exit code: 0]

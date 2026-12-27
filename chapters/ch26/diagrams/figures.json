@@ -1,0 +1,26 @@
+{
+  "chapter": 26,
+  "title": "Case Study: Ethereum",
+  "part": "Part VI - Case Studies: The Blockchain Industry, Chain by Chain",
+  "figures": [
+    {
+      "id": "fig-26-1",
+      "file_stem": "fig-26-1-ethereum-four-layer-quantum-surface",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-26-2",
+      "file_stem": "fig-26-2-ethereum-dual-track-pq-roadmap",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

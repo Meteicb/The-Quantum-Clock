@@ -1,0 +1,26 @@
+{
+  "chapter": 17,
+  "title": "Smart Contracts, Precompiles, and Layer 2",
+  "part": "Part IV - Building a Post-Quantum Blockchain from Scratch",
+  "figures": [
+    {
+      "id": "fig-17-1",
+      "file_stem": "fig-17-1-onchain-pq-gas-and-precompiles",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-17-2",
+      "file_stem": "fig-17-2-l2-rollup-quantum-surface",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

@@ -1,0 +1,8 @@
+[ATTACK 1] Strip PQ from NAIVE concat -> standalone ECDSA accepts? True
+[ATTACK 2] Strip PQ from COMPOSITE -> standalone ECDSA accepts?  False
+[ATTACK 3] Strip Trad from COMPOSITE -> standalone ML-DSA accepts? False
+[VERIFY 4] Legitimate Composite AND: True (AND_HYBRID -> trad=True, pq=True)
+[VERIFY 5] Post-sunset OR fallback: False (REJECT: OR window expired at block 25000000.)
+[VERIFY 6] Dual-PQ AND (Treasury): True (DUAL_PQ_AND -> ml_dsa=True, slh_dsa=True)
+
+[exit code: 0]

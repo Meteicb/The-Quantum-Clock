@@ -1,0 +1,26 @@
+{
+  "chapter": 10,
+  "title": "Lattice Signatures: ML-DSA and FN-DSA",
+  "part": "Part III - Post-Quantum Cryptography",
+  "figures": [
+    {
+      "id": "fig-10-1",
+      "file_stem": "fig-10-1-lattice-signature-sizes",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-10-2",
+      "file_stem": "fig-10-2-mldsa-vs-fndsa-architecture",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

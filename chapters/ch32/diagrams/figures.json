@@ -1,0 +1,26 @@
+{
+  "chapter": 32,
+  "title": "Roadmap to 2030 and Beyond",
+  "part": "Part VII - Action, Strategy, and Roadmap",
+  "figures": [
+    {
+      "id": "fig-32-1",
+      "file_stem": "fig-32-1-master-pq-roadmap-2027-2035",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-32-2",
+      "file_stem": "fig-32-2-trajectories-and-role-action-horizons",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

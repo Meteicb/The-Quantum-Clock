@@ -1,0 +1,26 @@
+{
+  "chapter": 7,
+  "title": "How Quantum Computers Break It",
+  "part": "Part II - The Quantum Threat to Blockchain Cryptography",
+  "figures": [
+    {
+      "id": "fig-7-1",
+      "file_stem": "fig-7-1-classical-vs-quantum-cost",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-7-2",
+      "file_stem": "fig-7-2-attack-scenarios-and-qubits",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

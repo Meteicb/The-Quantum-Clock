@@ -1,0 +1,13 @@
+Profile                                | Signers |    Per-Slot | Rate (kbps)
+------------------------------------------------------------------------------
+BLS12-381 Baseline (Ethereum)          |   32000 |      4.0 KB |         2.7
+BFT-150 Committee (FN-DSA-512)         |     101 |     65.7 KB |       269.1
+BFT-150 Committee (ML-DSA-65)          |     101 |    326.4 KB |      1336.9
+Ethereum PQ Orbit (EIP-8558 Cap)       |    1024 |     1.85 MB |      1293.1
+Lean Consensus (leanXMSS + STARK)      |   32000 |     97.7 KB |        66.7
+Naive Unaggregated (32k ML-DSA-65)     |   32000 |   100.99 MB |     70594.7
+
+Authorized leaf=1000, watermark=1001
+Post-crash watermark after K=64 safety leap: 1065
+
+[exit code: 0]

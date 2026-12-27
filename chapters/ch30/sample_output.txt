@@ -1,0 +1,27 @@
+=== Post-Quantum CI/CD Release-Gate Evaluator (Snapshot 2026-12-27) ===
+Controls: 30 total | P0-BLOCKER: 19 | P1-HIGH: 7 | P2-ADVISORY: 4 | Max Weighted Score: 94
+
+--- Candidate A: L1-Mainnet-v4.2-PQ-RC1 (MAINNET) ---
+Passed: 30/30 | Weighted Score: 94/94 (100.0%)
+P0 Fails: 0 | P1 Fails: 0 | P2 Fails: 0
+DECISION: GO (MAINNET RELEASE APPROVED)
+SCOPE:    Cleared for production mainnet release with standard post-launch telemetry
+
+--- Candidate B: Premature-PQ-L1-v1.0-RC0 (MAINNET) ---
+Passed: 23/30 | Weighted Score: 68/94 (72.3%)
+P0 Fails: 6 | P1 Fails: 1 | P2 Fails: 0
+  P0-BLOCKER failures: D1-02: FIPS 204/205 ctx domain separation; D2-01: Zero liboqs/prototype code in production consensus paths; D2-03: Constant-time verification (dudect + ctgrind/Valgrind); D2-05: Pinned patched dependencies (circl>=v1.6.3, OpenSSL 3.5.9+); D4-01: Zero hidden BN254/BLS12-381 wrappers in PQ/STARK rollups; D5-01: Shadow-fork 100% PQ-tx saturation stress test
+  P1-HIGH failures:    D5-03: Independent external PQC security audit sign-off
+DECISION: NO-GO / HARD BLOCK
+SCOPE:    BLOCKED (Not even public testnet until all P0 blockers are remediated)
+
+--- Candidate C: Controlled-Testnet-OptIn-Beta-v0.9 (TESTNET_BETA) ---
+Passed: 27/30 | Weighted Score: 89/94 (94.7%)
+P0 Fails: 0 | P1 Fails: 2 | P2 Fails: 1
+  P1-HIGH failures:    D3-04: Hardware wallet SRAM & APDU chunking on real silicon; D5-03: Independent external PQC security audit sign-off
+  P2-ADVISORY fails:   D5-05: Public bug bounty scope updated for PQ primitives
+DECISION: CONDITIONAL GO (TESTNET / OPT-IN BETA ONLY)
+SCOPE:    Permitted on incentivized testnet / opt-in beta with value cap; MAINNET BLOCKED until P1 sign-off
+
+
+[exit code: 0]

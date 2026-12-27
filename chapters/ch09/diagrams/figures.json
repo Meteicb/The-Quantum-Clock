@@ -1,0 +1,26 @@
+{
+  "chapter": 9,
+  "title": "Key Encapsulation with ML-KEM and HQC",
+  "part": "Part III - Post-Quantum Cryptography",
+  "figures": [
+    {
+      "id": "fig-9-1",
+      "file_stem": "fig-9-1-kem-flow-vs-ecdh",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-9-2",
+      "file_stem": "fig-9-2-mlkem-vs-hqc-sizes",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

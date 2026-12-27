@@ -1,0 +1,26 @@
+{
+  "chapter": 4,
+  "title": "The Quantum Moment",
+  "part": "Part II - The Quantum Threat to Blockchain Cryptography",
+  "figures": [
+    {
+      "id": "fig-4-1",
+      "file_stem": "fig-4-1-quantum-vs-migration-timeline",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-4-2",
+      "file_stem": "fig-4-2-risk-framework-matrix",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

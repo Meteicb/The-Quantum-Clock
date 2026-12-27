@@ -1,0 +1,38 @@
+==================================================================================================================
+TABLE 1: POST-QUANTUM SIGNATURE, KEY & PACKET OVERHEAD COMPARISON (SNAPSHOT: 2026-12-27)
+==================================================================================================================
+Chain                      Scheme              PK(B) Sig(B) Wire(B) xEd25519  %SolMTU  TrieSave Statefulness         
+------------------------------------------------------------------------------------------------------------------
+Ed25519 (Baseline)         Ed25519                32     64      96     1.0x     7.8%      0.0% Stateless            
+QRL 1.0 (Mainnet 2018)     XMSS (H=10)            67   2500    2567    26.7x   208.4%     41.8% Stateful (1,024 OTS) 
+QRL 2.0 Zond (RC1)         ML-DSA-87            2592   4627    7219    75.2x   586.0%     99.2% Stateless            
+Mochimo (Mainnet 2018)     WOTS+ (n=32,w=16)    2208   2144    4352    45.3x   353.2%      0.0% One-Time (1 sig/addr)
+Algorand (v5.0.0)          Falcon-1024          1793   1280    3073    32.0x   249.4%     98.2% Stateless            
+Sui (Protocol 145)         ML-DSA-65            1952   3309    5261    54.8x   427.0%     98.4% Stateless            
+NEAR (NEP-645)             ML-DSA-65            1952   3309    5261    54.8x   427.0%     98.4% Stateless            
+Aptos (AIP-137)            SLH-DSA-SHA2-128s      32   7856    7888    82.2x   640.3%      0.0% Stateless (Hash-only)
+Solana (SIMD-0759 target)  ML-DSA-44            1312   2420    3732    38.9x   302.9%     97.6% Stateless            
+Solana (App Falcon-512)    Falcon-512            897    666    1563    16.3x   126.9%     96.4% Stateless            
+
+--- KEY ARCHITECTURAL COMPUTATIONS ---
+Mochimo 2018 canonical single-transfer tx size: 3*2208 + 24 + 2144 = 8792 bytes (35.2x typical 250B classical tx)
+Sui 128 KB max tx capacity for ML-DSA-65 (pk+sig=5,261B, 512B header): up to 24 signatures (supports large k-of-N PQ multisigs)
+NEAR NEP-645 state-trie saving (32B SHA3-256 hash vs 1,952B ML-DSA-65 pk): 98.36% reduction per access key
+Solana legacy 1,232B MTU vs Falcon-512 (1563B): 1.27x limit -> needs >= 2 packets (explains SIMD-0742 8KB/12KB tx)
+Solana legacy 1,232B MTU vs ML-DSA-44 (3732B): 3.03x limit -> needs >= 4 packets (explains SIMD-0742 8KB/12KB tx)
+Solana legacy 1,232B MTU vs SLH-DSA-128s (7888B): 6.40x limit -> needs >= 7 packets (explains SIMD-0742 8KB/12KB tx)
+
+==================================================================================================================
+TABLE 2: 7-GATE 'QUANTUM-NATIVE CLAIM' ENGINEERING AUDIT SCORER (MAX = 100)
+==================================================================================================================
+Profile                                           G1  G2  G3  G4  G5  G6  G7  Verdict
+------------------------------------------------------------------------------------------------------------------
+A. Mainnet PQ-Native (QRL 1.0 XMSS)               18  20  13   8   9   6   5  VERIFIED PQ DEPLOYMENT (79/100)
+B. Mainnet Multi-Layer Opt-In (Algorand v5.0)     16  18  11  14   8   9   7  VERIFIED PQ DEPLOYMENT (83/100)
+C. Mainnet Account-Only Opt-In (NEAR/Sui/Aptos)   20  17   7  15   8  10   6  PARTIAL-LAYER PQ (83/100 — Consensus/Tooling Gaps)
+D. App-Layer Vault + Pre-Mainnet (Solana Dec 2026)  14   5   4   9   4   5   5  PRE-PRODUCTION (46/100 — Not Mainnet Native)
+E. Marketing 'Quantum-Native' Vaporware            2   0   2   4   0   2   1  FAIL / RED FLAG (11/100 — Unreviewed Custom Crypto)
+
+[OK] ch27_pq_chains_audit.py completed with exit code 0.
+
+[exit code: 0]

@@ -1,0 +1,26 @@
+{
+  "chapter": 19,
+  "title": "Crypto-Agility and Hybrid Signatures",
+  "part": "Part V - Migration Strategies and Playbooks",
+  "figures": [
+    {
+      "id": "fig-19-1",
+      "file_stem": "fig-19-1-hybrid-combiner-and-stripping-defense",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-19-2",
+      "file_stem": "fig-19-2-and-vs-or-policy-matrix",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

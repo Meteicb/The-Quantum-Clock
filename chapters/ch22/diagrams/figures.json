@@ -1,0 +1,26 @@
+{
+  "chapter": 22,
+  "title": "State Size, Bandwidth, and Throughput Trade-offs",
+  "part": "Part V - Migration Strategies and Playbooks",
+  "figures": [
+    {
+      "id": "fig-22-1",
+      "file_stem": "fig-22-1-tps-and-bandwidth-by-chain-archetype",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-22-2",
+      "file_stem": "fig-22-2-migration-queue-and-mitigation-leverage",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

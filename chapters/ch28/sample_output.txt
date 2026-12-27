@@ -1,0 +1,29 @@
+=== BOOK 1 CHAPTER 28: INSTITUTIONAL CUSTODY & PQ MIGRATION MODEL (2026-12-27) ===
+
+PART A: COLD-WALLET SWEEP CAPACITY & OPERATIONAL TIMELINE
+Profile                                | Scheme                         | Data(MB) | Cerem(d) | Block(d) | Eff(d) | Bottleneck
+------------------------------------------------------------------------------------------------------------------------------
+Spot ETF Qualified Custodian           | Classical_P2WSH_Hygiene_Sweep  |     4.37 |       38 |        1 |     38 | Ceremony-Bound
+Spot ETF Qualified Custodian           | PQ_ML_DSA_65_2of3_Vault        |   214.23 |       38 |       15 |     38 | Ceremony-Bound
+Spot ETF Qualified Custodian           | PQ_SLH_DSA_128s_Single         |   135.50 |       38 |       10 |     38 | Ceremony-Bound
+Tier-1 Centralized Exchange (CEX)      | Classical_P2WSH_Hygiene_Sweep  |    28.87 |       10 |        2 |     10 | Ceremony-Bound
+Tier-1 Centralized Exchange (CEX)      | PQ_ML_DSA_65_2of3_Vault        |  1427.88 |       10 |       72 |     72 | Block-Space-Bound
+Tier-1 Centralized Exchange (CEX)      | PQ_SLH_DSA_128s_Single         |   903.02 |       10 |       46 |     46 | Block-Space-Bound
+MPC-First Institutional Desk           | Classical_P2WSH_Hygiene_Sweep  |     9.00 |       20 |        1 |     20 | Ceremony-Bound
+MPC-First Institutional Desk           | PQ_ML_DSA_65_2of3_Vault        |   428.81 |       20 |       43 |     43 | Block-Space-Bound
+MPC-First Institutional Desk           | PQ_SLH_DSA_128s_Single         |   271.32 |       20 |       28 |     28 | Block-Space-Bound
+Hardware-Backed Treasury / Bank Desk   | Classical_P2WSH_Hygiene_Sweep  |     0.11 |        5 |        1 |      5 | Ceremony-Bound
+Hardware-Backed Treasury / Bank Desk   | PQ_ML_DSA_65_2of3_Vault        |     5.36 |        5 |        2 |      5 | Ceremony-Bound
+Hardware-Backed Treasury / Bank Desk   | PQ_SLH_DSA_128s_Single         |     3.39 |        5 |        1 |      5 | Ceremony-Bound
+
+PART B: INSTITUTIONAL PQ READINESS SCORECARD (0-100, Snapshot 2026-12-27)
+Profile                                |  HSM |  MPC |  PoR |  Hyg |  Reg | Total | Primary Trap
+------------------------------------------------------------------------------------------------
+Spot ETF Qualified Custodian           |   11 |   16 |   17 |   18 |   11 |    73 | FIPS 140-3 CMVP lag for PQC firmware + L1 soft-fork dependency
+Tier-1 Centralized Exchange (CEX)      |   10 |   11 |    9 |   12 |   10 |    52 | High UTXO volume + PoR address reuse + multi-jurisdiction rules
+MPC-First Institutional Desk           |   12 |    7 |   14 |   13 |    9 |    55 | Legacy ECDSA/EdDSA MPC-TSS debt; threshold ML-DSA immaturity
+Hardware-Backed Treasury / Bank Desk   |   13 |   17 |   16 |   16 |   14 |    76 | HSM vendor certification cycle & air-gapped ceremony latency
+
+[OK] All sanity assertions passed. Model deterministic and verified.
+
+[exit code: 0]

@@ -1,0 +1,35 @@
+{
+  "chapter": 1,
+  "title": "What Is Quantum Physics and the Quantum Itself?",
+  "part": "Part I - Understanding the Quantum World",
+  "figures": [
+    {
+      "id": "fig-1-1",
+      "file_stem": "fig-1-1-continuous-vs-quantum",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-1-2",
+      "file_stem": "fig-1-2-double-slit",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-1-3",
+      "file_stem": "fig-1-3-bell-test",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

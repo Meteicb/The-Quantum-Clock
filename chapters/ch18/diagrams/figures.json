@@ -1,0 +1,26 @@
+{
+  "chapter": 18,
+  "title": "Bridges, Oracles, Custody Infrastructure, and Wallets",
+  "part": "Part IV - Building a Post-Quantum Blockchain from Scratch",
+  "figures": [
+    {
+      "id": "fig-18-1",
+      "file_stem": "fig-18-1-bridge-and-oracle-pq-upgrade",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-18-2",
+      "file_stem": "fig-18-2-se-hsm-constraints-and-pq-hd-derivation",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

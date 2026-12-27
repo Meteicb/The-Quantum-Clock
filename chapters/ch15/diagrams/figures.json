@@ -1,0 +1,26 @@
+{
+  "chapter": 15,
+  "title": "Blocks, State, and Network Propagation",
+  "part": "Part IV - Building a Post-Quantum Blockchain from Scratch",
+  "figures": [
+    {
+      "id": "fig-15-1",
+      "file_stem": "fig-15-1-annual-storage-and-bandwidth",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-15-2",
+      "file_stem": "fig-15-2-pq-block-propagation-and-aggregation-pipeline",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

@@ -1,0 +1,31 @@
+============================================================================================
+1. EXECUTION LAYER: CALLDATA / FRAME GAS & 60M-GAS BLOCK THROUGHPUT (12s SLOT)
+============================================================================================
+Scheme                         | Sig+PK (B) |  Floor Gas | Total Tx Gas | Max Tx/Blk | Max TPS
+----------------------------------------------------------------------------------------------
+secp256k1 (ECDSA EOA)          |         65 |          0 |       21,000 |      2,857 |   238.1
+FN-DSA-512 (Falcon-512)        |      1,563 |     62,520 |       83,520 |        718 |    59.8
+ML-DSA-44                      |      3,732 |    149,280 |      170,280 |        352 |    29.3
+leanSPHINCS (160-bit, raw)     |      6,812 |    326,976 |      351,926 |        170 |    14.2
+SLH-DSA-SHA2-128s              |      7,888 |    315,520 |      336,520 |        178 |    14.8
+leanSPHINCS + EIP-8288 STARK   |      6,812 |          0 |       49,094 |      1,222 |   101.8
+
+============================================================================================
+2. CONSENSUS LAYER: ATTESTATION BANDWIDTH PER 12s SLOT (1.05M VALIDATORS)
+============================================================================================
+Consensus Design                 | Voters/Slot |    Slot Data | Rate (KB/s) | Status
+------------------------------------------------------------------------------------
+Classic Gasper (BLS12-381 agg)   |      32,812 |      10.0 KB |         0.8 | Current L1 (quantum-vulnerable)
+Naive Full leanXMSS (no agg)     |      32,812 |     70.85 MB |      6045.4 | Breaks 12s slot P2P budget
+Naive Full ML-DSA-44 (no agg)    |      32,812 |     75.73 MB |      6462.0 | Breaks 12s slot P2P budget
+PQ Orbit (EIP-8558, leanXMSS)    |         256 |     566.0 KB |        47.2 | Izar interim (~256/slot)
+Post-leanVM STARK Agg (Full)     |      32,812 |     192.0 KB |        16.0 | Full attestation restored
+
+--- PQ Orbit Economic Finality Trade-off (EIP-8558) ---
+Total staked ETH (Dec 2026)                : 44,400,000 ETH
+Core seats (updated spec)                  : 7,168 (+ 1,024 rotating = 8,192/epoch)
+Max core stake @ 2,048 ETH/validator cap   : 14,680,064 ETH (33.1% of staked ETH)
+Theoretical max core stake @ 8,192 ETH cap : 58,720,256 ETH (>100% of staked ETH)
+leanXMSS / BLS12-381 signature size ratio  : 23.6x
+
+[exit code: 0]

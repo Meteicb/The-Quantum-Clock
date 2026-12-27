@@ -1,0 +1,70 @@
+=== BOOK 1 CH 32: 2027-2035 CRITICAL-PATH & DEPENDENCY SIMULATOR ===
+Baseline Start: 2027-01 (Month 0)
+Hard Cliffs: 2030-12 = 48m | 2031-12 = 60m | 2035-12 = 108m
+
+Archetype          Mode      Finish(m)  FinishDate   vs 2030   vs 2035  Critical Path
+-------------------------------------------------------------------------------------------------------------------
+BTC_CUSTODY        nominal          36     2030-01      +12m      +72m  L1_SPEC -> L1_FORK -> VAULT_SWEEP
+BTC_CUSTODY        delayed          57     2031-10       -9m      +51m  L1_SPEC -> L1_FORK -> VAULT_SWEEP
+ETH_STAKER         nominal          28     2029-05      +20m      +80m  HSM_GA -> CUSTODY_INT -> VAULT_SWEEP
+ETH_STAKER         delayed          47     2030-12       +1m      +61m  L1_SPEC -> L1_FORK -> VAULT_SWEEP
+AGILE_L1_ROLLUP    nominal          25     2029-02      +23m      +83m  HSM_GA -> CUSTODY_INT -> VAULT_SWEEP
+AGILE_L1_ROLLUP    delayed          35     2029-12      +13m      +73m  HSM_GA -> CUSTODY_INT -> VAULT_SWEEP
+REGULATED_BANK     nominal          34     2029-11      +14m      +74m  HSM_GA -> CORE_INT -> AUDIT_CUTOVER
+REGULATED_BANK     delayed          47     2030-12       +1m      +61m  HSM_GA -> CORE_INT -> AUDIT_CUTOVER
+
+=== DETAILED TASK WINDOWS (NOMINAL vs DELAYED) ===
+
+[BTC_CUSTODY]
+  NOMINAL (Total 36m -> 2030-01):
+     HSM_GA         0m..14m (2027-01..2028-03)  FIPS 140-3 L3 PQC HSM GA
+   * L1_SPEC        0m..15m (2027-01..2028-04)  BIP-360/P2MR + PQ Sig Spec Freeze
+   * L1_FORK       15m..27m (2028-04..2029-04)  Bitcoin Soft-Fork Activation
+     CUSTODY_INT   15m..25m (2028-04..2029-02)  Custodian MPC/HSM Firmware & Audit
+   * VAULT_SWEEP   27m..36m (2029-04..2030-01)  Cold-Vault UTXO Sweep (4 MWU Fee Discipline)
+  DELAYED (Total 57m -> 2031-10):
+     HSM_GA         0m..20m (2027-01..2028-09)  FIPS 140-3 L3 PQC HSM GA (+6m slip)
+   * L1_SPEC        0m..27m (2027-01..2029-04)  BIP-360/P2MR + PQ Sig Spec Freeze (+12m)
+   * L1_FORK       27m..45m (2029-04..2030-10)  Bitcoin Soft-Fork Activation (+6m)
+     CUSTODY_INT   27m..39m (2029-04..2030-04)  Custodian MPC/HSM Firmware & Audit
+   * VAULT_SWEEP   45m..57m (2030-10..2031-10)  Cold-Vault UTXO Sweep (Congested Mempool)
+
+[ETH_STAKER]
+  NOMINAL (Total 28m -> 2029-05):
+   * HSM_GA         0m..14m (2027-01..2028-03)  FIPS 140-3 L3 PQC HSM GA
+     L1_SPEC        0m..10m (2027-01..2027-11)  EIP-8141/8560 + PQ Orbit Spec Lock
+     L1_FORK       10m..20m (2027-11..2028-09)  Ethereum Hegota/Izar Mainnet Activation
+   * CUSTODY_INT   14m..22m (2028-03..2028-11)  Smart-Account & Validator HSM Integration
+   * VAULT_SWEEP   22m..28m (2028-11..2029-05)  Validator Credential & Vault Migration
+  DELAYED (Total 47m -> 2030-12):
+     HSM_GA         0m..20m (2027-01..2028-09)  FIPS 140-3 L3 PQC HSM GA (+6m slip)
+   * L1_SPEC        0m..20m (2027-01..2028-09)  EIP-8141/8560 + PQ Orbit Spec Lock (+10m)
+   * L1_FORK       20m..38m (2028-09..2030-03)  Ethereum Hegota/Izar Activation (+8m)
+     CUSTODY_INT   20m..30m (2028-09..2029-07)  Smart-Account & Validator HSM Integration
+   * VAULT_SWEEP   38m..47m (2030-03..2030-12)  Validator Credential & Vault Migration
+
+[AGILE_L1_ROLLUP]
+  NOMINAL (Total 25m -> 2029-02):
+   * HSM_GA         0m..14m (2027-01..2028-03)  FIPS 140-3 L3 PQC HSM GA
+     L1_FORK        0m.. 9m (2027-01..2027-10)  Native PQ / AA Protocol Upgrade
+   * CUSTODY_INT   14m..21m (2028-03..2028-10)  Custodian SDK & Key-Ceremony Integration
+   * VAULT_SWEEP   21m..25m (2028-10..2029-02)  Account & Treasury Cutover
+  DELAYED (Total 35m -> 2029-12):
+   * HSM_GA         0m..20m (2027-01..2028-09)  FIPS 140-3 L3 PQC HSM GA (+6m slip)
+     L1_FORK        0m..15m (2027-01..2028-04)  Native PQ / AA Protocol Upgrade (+6m)
+   * CUSTODY_INT   20m..29m (2028-09..2029-06)  Custodian SDK & Key-Ceremony Integration
+   * VAULT_SWEEP   29m..35m (2029-06..2029-12)  Account & Treasury Cutover
+
+[REGULATED_BANK]
+  NOMINAL (Total 34m -> 2029-11):
+     BOARD_PLAN     0m..12m (2027-01..2028-01)  MAS/HKMA Board Plan & Crypto Inventory
+   * HSM_GA         0m..14m (2027-01..2028-03)  FIPS 140-3 L3 PQC HSM & PKI Vendor GA
+   * CORE_INT      14m..28m (2028-03..2029-05)  Core Banking PKI, Custody & Rail Integration
+   * AUDIT_CUTOVER 28m..34m (2029-05..2029-11)  Parallel Hybrid Run & Supervisory Attestation
+  DELAYED (Total 47m -> 2030-12):
+     BOARD_PLAN     0m..12m (2027-01..2028-01)  MAS/HKMA Board Plan & Crypto Inventory
+   * HSM_GA         0m..20m (2027-01..2028-09)  FIPS 140-3 L3 PQC HSM & PKI Vendor GA (+6m)
+   * CORE_INT      20m..38m (2028-09..2030-03)  Core Banking PKI, Custody & Rail Integration (+4m)
+   * AUDIT_CUTOVER 38m..47m (2030-03..2030-12)  Parallel Hybrid Run & Supervisory Attestation (+3m)
+
+[exit code: 0]

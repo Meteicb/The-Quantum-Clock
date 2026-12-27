@@ -1,0 +1,26 @@
+{
+  "chapter": 13,
+  "title": "Anatomy of a Post-Quantum Layer 1",
+  "part": "Part IV - Building a Post-Quantum Blockchain from Scratch",
+  "figures": [
+    {
+      "id": "fig-13-1",
+      "file_stem": "fig-13-1-pq-l1-l2-architecture",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-13-2",
+      "file_stem": "fig-13-2-native-vs-retrofit-l1",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

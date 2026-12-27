@@ -1,0 +1,26 @@
+{
+  "chapter": 23,
+  "title": "Operational Migration Playbooks",
+  "part": "Part V - Migration Strategies and Playbooks",
+  "figures": [
+    {
+      "id": "fig-23-1",
+      "file_stem": "fig-23-1-four-phase-migration-roadmap",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-23-2",
+      "file_stem": "fig-23-2-pq-verification-and-audit-pipeline",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

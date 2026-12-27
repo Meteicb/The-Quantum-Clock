@@ -1,0 +1,26 @@
+{
+  "chapter": 16,
+  "title": "Consensus, Validators, and Randomness",
+  "part": "Part IV - Building a Post-Quantum Blockchain from Scratch",
+  "figures": [
+    {
+      "id": "fig-16-1",
+      "file_stem": "fig-16-1-validator-attestation-aggregation",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-16-2",
+      "file_stem": "fig-16-2-validator-key-lifecycle-and-randomness",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

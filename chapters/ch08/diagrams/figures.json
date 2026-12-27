@@ -1,0 +1,26 @@
+{
+  "chapter": 8,
+  "title": "Families of Post-Quantum Cryptography",
+  "part": "Part III - Post-Quantum Cryptography",
+  "figures": [
+    {
+      "id": "fig-8-1",
+      "file_stem": "fig-8-1-nist-pqc-process",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-8-2",
+      "file_stem": "fig-8-2-five-pqc-families",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

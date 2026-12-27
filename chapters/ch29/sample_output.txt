@@ -1,0 +1,38 @@
+=== TABLE 1: BUILDER ARCHETYPE STACK & WITNESS OVERHEAD (Snapshot 2026-12-27) ===
+Classical baseline (ECDSA secp256k1): pk=33 B, sig=64 B, total=97 B
+
+Code | Archetype                                    | Primary Sig | Wire (B) | vs ECDSA | Backup Sig   | Total Mo
+-----------------------------------------------------------------------------------------------------------------
+A1   | Greenfield L1 / App-Chain                    | ML-DSA-65  |    5,261 |    54.2x | SLH-DSA-128s |    12 mo
+A2   | Existing EVM / Cosmos / Substrate / Move Chain | ML-DSA-44  |    3,732 |    38.5x | SLH-DSA-128s |    30 mo
+A3   | Wallet, Hardware & SDK Team                  | ML-DSA-44  |    3,732 |    38.5x | SLH-DSA-128s |    18 mo
+A4   | Cross-Chain Bridge & Light-Client Relay      | ML-DSA-65  |    5,261 |    54.2x | SLH-DSA-128s |    18 mo
+A5   | Institutional DeFi & ZK-Rollup Protocol      | ML-DSA-65  |    5,261 |    54.2x | SLH-DSA-128s |    22 mo
+
+=== TABLE 2: FOUR-PHASE ROLLOUT SCHEDULE (MONTHS) & HARDWARE RAM CHECK ===
+Code |  P0 |  P1 |  P2 |  P3 |  Sum |  Sig RAM | SE 64KiB?  | Primary Bottleneck
+--------------------------------------------------------------------------------
+A1   |   2 |   4 |   4 |   2 |   12 |    78 KiB | TIGHT/FAIL | Fee metering split (CPU vs witness bytes) & genesis agility
+A2   |   3 |   6 |   9 |  12 |   30 |    56 KiB | TIGHT/FAIL | RPC/indexer V2 format lag & consensus hard-fork coordination
+A3   |   2 |   4 |   6 |   6 |   18 |    56 KiB | TIGHT/FAIL | Legacy SE 50-64 KiB RAM ceiling & opt-in vault migration UX
+A4   |   2 |   4 |   6 |   6 |   18 |    78 KiB | TIGHT/FAIL | BN254/BLS pairing deprecation & verifier-router gas cost
+A5   |   2 |   5 |   6 |   9 |   22 |    78 KiB | TIGHT/FAIL | Replacing Groth16/BN254 verifiers & multisig signer rotation
+
+=== TABLE 3: PRODUCTION LIBRARY MATURITY MATRIX (2026-12-27) ===
+Library                            | Lang                | Score | Production Status
+------------------------------------------------------------------------------------
+OpenSSL 3.5.9 FIPS / 3.5.10 LTS    | C / C++             |  96/100 | YES (Production + Regulated)
+libcrux-ml-dsa v0.0.13 (Cryspen)   | Rust (no_std / AVX2) |  90/100 | YES (High-Assurance Nodes)
+Cloudflare circl v1.6.5            | Go                  |  88/100 | YES (Go Nodes & Relays)
+RustCrypto ml-dsa v0.1.3           | Pure Rust           |  82/100 | YES (With Audit Pinning)
+@noble/post-quantum v0.8.1         | TypeScript / JS     |  85/100 | YES (Wallets & Browser SDKs)
+Open Quantum Safe liboqs v0.17.0   | C (+ wrappers)      |  62/100 | NO (Prototype & Benchmark Only)
+
+=== BLOCK WITNESS BUDGET (1,000 SINGLE-SIG TXS) ===
+  ECDSA_secp256k1 :    97 B/tx ->   0.09 MiB per 1,000 txs (  1.0x classical)
+  FN-DSA-512      : 1,563 B/tx ->   1.49 MiB per 1,000 txs ( 16.1x classical)
+  ML-DSA-44       : 3,732 B/tx ->   3.56 MiB per 1,000 txs ( 38.5x classical)
+  ML-DSA-65       : 5,261 B/tx ->   5.02 MiB per 1,000 txs ( 54.2x classical)
+  SLH-DSA-128s    : 7,888 B/tx ->   7.52 MiB per 1,000 txs ( 81.3x classical)
+
+[exit code: 0]

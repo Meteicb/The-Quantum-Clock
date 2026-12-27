@@ -1,0 +1,35 @@
+{
+  "chapter": 2,
+  "title": "What Is Quantum Computing?",
+  "part": "Part I - Understanding the Quantum World",
+  "figures": [
+    {
+      "id": "fig-2-1",
+      "file_stem": "fig-2-1-bit-qubit-interference",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-2-2",
+      "file_stem": "fig-2-2-physical-vs-logical",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-2-3",
+      "file_stem": "fig-2-3-coprocessor-stack",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

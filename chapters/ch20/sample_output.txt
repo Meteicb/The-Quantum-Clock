@@ -1,0 +1,87 @@
+{
+  "destination_pq_address": "bc1zpq9m4k7v2x8n3r5t6w0y",
+  "seed_entropy_bits": 256,
+  "derivation_path": "m/360'/0'/0'/0'/0'",
+  "total_addresses_audited": 6,
+  "scheduled_sweeps": 5,
+  "deferred_dust_count": 1,
+  "total_estimated_fee_usd": 93.52,
+  "privacy_clusters_isolated": 5,
+  "waves": [
+    {
+      "tier": "TIER_1_EXPOSED_PUBKEY",
+      "custody_role": "HOT",
+      "address": "bc1p9x...hot01",
+      "chain": "BTC",
+      "balance_usd": 4200000.0,
+      "privacy_cluster": "exch-hot",
+      "canary_test_usd": 250.0,
+      "main_sweep_usd": 4199750.0,
+      "est_total_fee_usd": 60.7,
+      "change_policy": "FORCED_PQ_CHANGE -> bc1zpq9m4k7v2x8n3r5t6w0y_chg",
+      "wave_order": 1
+    },
+    {
+      "tier": "TIER_1_EXPOSED_PUBKEY",
+      "custody_role": "HOT",
+      "address": "0x71C7...eoa01",
+      "chain": "EVM",
+      "balance_usd": 1150000.0,
+      "privacy_cluster": "evm-ops",
+      "canary_test_usd": 250.0,
+      "main_sweep_usd": 1149750.0,
+      "est_total_fee_usd": 9.0,
+      "change_policy": "FORCED_PQ_CHANGE -> bc1zpq9m4k7v2x8n3r5t6w0y_chg",
+      "wave_order": 2
+    },
+    {
+      "tier": "TIER_1_EXPOSED_PUBKEY",
+      "custody_role": "WARM",
+      "address": "1A1zP1...reused",
+      "chain": "BTC",
+      "balance_usd": 850000.0,
+      "privacy_cluster": "treasury-a",
+      "canary_test_usd": 250.0,
+      "main_sweep_usd": 849750.0,
+      "est_total_fee_usd": 9.02,
+      "change_policy": "FORCED_PQ_CHANGE -> bc1zpq9m4k7v2x8n3r5t6w0y_chg",
+      "wave_order": 3
+    },
+    {
+      "tier": "TIER_2_HASHED_UNSPENT",
+      "custody_role": "COLD",
+      "address": "bc1q8f...fresh",
+      "chain": "BTC",
+      "balance_usd": 620000.0,
+      "privacy_cluster": "cold-vault-1",
+      "canary_test_usd": 250.0,
+      "main_sweep_usd": 619750.0,
+      "est_total_fee_usd": 5.8,
+      "change_policy": "FORCED_PQ_CHANGE -> bc1zpq9m4k7v2x8n3r5t6w0y_chg",
+      "wave_order": 4
+    },
+    {
+      "tier": "TIER_3_CONTRACT_OR_VAULT",
+      "custody_role": "COLD",
+      "address": "0x99Aa...safe",
+      "chain": "EVM",
+      "balance_usd": 3500000.0,
+      "privacy_cluster": "dao-treasury",
+      "canary_test_usd": 250.0,
+      "main_sweep_usd": 3499750.0,
+      "est_total_fee_usd": 9.0,
+      "change_policy": "FORCED_PQ_CHANGE -> bc1zpq9m4k7v2x8n3r5t6w0y_chg",
+      "wave_order": 5
+    }
+  ],
+  "deferred_dust": [
+    {
+      "address": "bc1q00...dust",
+      "balance_usd": 12.0,
+      "est_fee_usd": 6.13,
+      "reason": "Economically dust at current fee rate; defer to low-fee window"
+    }
+  ]
+}
+
+[exit code: 0]

@@ -1,0 +1,26 @@
+{
+  "chapter": 12,
+  "title": "Cryptographic Trade-offs for Blockchains",
+  "part": "Part III - Post-Quantum Cryptography",
+  "figures": [
+    {
+      "id": "fig-12-1",
+      "file_stem": "fig-12-1-master-pq-signature-comparison",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-12-2",
+      "file_stem": "fig-12-2-scheme-selection-by-role",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

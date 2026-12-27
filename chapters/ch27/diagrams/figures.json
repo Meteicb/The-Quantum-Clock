@@ -1,0 +1,26 @@
+{
+  "chapter": 27,
+  "title": "Case Study: Chains with Post-Quantum Capabilities",
+  "part": "Part VI - Case Studies: The Blockchain Industry, Chain by Chain",
+  "figures": [
+    {
+      "id": "fig-27-1",
+      "file_stem": "fig-27-1-pq-chains-architecture-matrix",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-27-2",
+      "file_stem": "fig-27-2-quantum-native-7-gate-audit",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

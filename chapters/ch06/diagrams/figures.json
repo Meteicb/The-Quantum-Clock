@@ -1,0 +1,26 @@
+{
+  "chapter": 6,
+  "title": "Keys, Addresses, and Exposure",
+  "part": "Part II - The Quantum Threat to Blockchain Cryptography",
+  "figures": [
+    {
+      "id": "fig-6-1",
+      "file_stem": "fig-6-1-crypto-in-a-block",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    },
+    {
+      "id": "fig-6-2",
+      "file_stem": "fig-6-2-pubkey-exposure-lifecycle",
+      "formats": [
+        "vector SVG",
+        "PNG (colour)",
+        "PNG (grayscale check)"
+      ]
+    }
+  ],
+  "note": "Figure artwork carries localized labels and is distributed with the published book, not in this repository."
+}

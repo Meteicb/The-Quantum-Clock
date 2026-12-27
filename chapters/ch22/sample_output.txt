@@ -1,0 +1,228 @@
+{
+  "utxo_l1": [
+    {
+      "profile": "classical",
+      "witness_B": 100,
+      "tx_wu": 660,
+      "tps": 10.1,
+      "block_MB": 1.45,
+      "archive_TB_yr": 0.076,
+      "egress_Mbps_8peers": 0.16,
+      "days_17m_100pct": 14.8,
+      "days_17m_20pct": 74.2,
+      "days_160m_100pct": 138.9
+    },
+    {
+      "profile": "fn_dsa_512",
+      "witness_B": 1563,
+      "tx_wu": 2123,
+      "tps": 3.14,
+      "block_MB": 3.21,
+      "archive_TB_yr": 0.169,
+      "egress_Mbps_8peers": 0.34,
+      "days_17m_100pct": 58.3,
+      "days_17m_20pct": 291.5,
+      "days_160m_100pct": 545.5
+    },
+    {
+      "profile": "ml_dsa_65",
+      "witness_B": 5261,
+      "tx_wu": 5821,
+      "tps": 1.15,
+      "block_MB": 3.71,
+      "archive_TB_yr": 0.195,
+      "egress_Mbps_8peers": 0.4,
+      "days_17m_100pct": 168.2,
+      "days_17m_20pct": 841.0,
+      "days_160m_100pct": 1573.8
+    },
+    {
+      "profile": "hybrid",
+      "witness_B": 5361,
+      "tx_wu": 5921,
+      "tps": 1.12,
+      "block_MB": 3.71,
+      "archive_TB_yr": 0.195,
+      "egress_Mbps_8peers": 0.4,
+      "days_17m_100pct": 171.1,
+      "days_17m_20pct": 855.5,
+      "days_160m_100pct": 1601.0
+    },
+    {
+      "profile": "slh_dsa_128s",
+      "witness_B": 7888,
+      "tx_wu": 8448,
+      "tps": 0.79,
+      "block_MB": 3.8,
+      "archive_TB_yr": 0.2,
+      "egress_Mbps_8peers": 0.41,
+      "days_17m_100pct": 246.4,
+      "days_17m_20pct": 1231.8,
+      "days_160m_100pct": 2305.2
+    }
+  ],
+  "evm_l1": [
+    {
+      "profile": "classical",
+      "wire_auth_B": 65,
+      "tx_gas": 21000,
+      "tps": 238.08,
+      "slot_KB": 500.0,
+      "archive_TB_yr": 1.31,
+      "egress_Mbps_8peers": 2.67,
+      "days_50m_100pct": 2.4,
+      "days_50m_20pct": 12.2
+    },
+    {
+      "profile": "fn_dsa_512",
+      "wire_auth_B": 1563,
+      "tx_gas": 83520,
+      "tps": 59.83,
+      "slot_KB": 1201.2,
+      "archive_TB_yr": 3.16,
+      "egress_Mbps_8peers": 6.41,
+      "days_50m_100pct": 9.7,
+      "days_50m_20pct": 48.4
+    },
+    {
+      "profile": "ml_dsa_65",
+      "wire_auth_B": 5261,
+      "tx_gas": 231440,
+      "tps": 21.58,
+      "slot_KB": 1391.1,
+      "archive_TB_yr": 3.66,
+      "egress_Mbps_8peers": 7.42,
+      "days_50m_100pct": 26.8,
+      "days_50m_20pct": 134.1
+    },
+    {
+      "profile": "hybrid",
+      "wire_auth_B": 5361,
+      "tx_gas": 235440,
+      "tps": 21.17,
+      "slot_KB": 1389.6,
+      "archive_TB_yr": 3.65,
+      "egress_Mbps_8peers": 7.41,
+      "days_50m_100pct": 27.3,
+      "days_50m_20pct": 136.7
+    },
+    {
+      "profile": "slh_dsa_128s",
+      "wire_auth_B": 7888,
+      "tx_gas": 336520,
+      "tps": 14.83,
+      "slot_KB": 1423.6,
+      "archive_TB_yr": 3.74,
+      "egress_Mbps_8peers": 7.59,
+      "days_50m_100pct": 39.0,
+      "days_50m_20pct": 195.1
+    }
+  ],
+  "high_tps_l1": [
+    {
+      "profile": "classical",
+      "tx_bytes": 276,
+      "egress_Mbps_at_1500tps": 66.2,
+      "tps_under_1gbps_cap": 1500,
+      "archive_TB_yr_at_1500tps": 13.1,
+      "days_50m_100pct": 0.39,
+      "days_50m_20pct": 1.9
+    },
+    {
+      "profile": "fn_dsa_512",
+      "tx_bytes": 1743,
+      "egress_Mbps_at_1500tps": 418.3,
+      "tps_under_1gbps_cap": 1500,
+      "archive_TB_yr_at_1500tps": 82.5,
+      "days_50m_100pct": 0.39,
+      "days_50m_20pct": 1.9
+    },
+    {
+      "profile": "ml_dsa_65",
+      "tx_bytes": 5441,
+      "egress_Mbps_at_1500tps": 1305.8,
+      "tps_under_1gbps_cap": 1148.7,
+      "archive_TB_yr_at_1500tps": 257.4,
+      "days_50m_100pct": 0.5,
+      "days_50m_20pct": 2.5
+    },
+    {
+      "profile": "hybrid",
+      "tx_bytes": 5541,
+      "egress_Mbps_at_1500tps": 1329.8,
+      "tps_under_1gbps_cap": 1128.0,
+      "archive_TB_yr_at_1500tps": 262.1,
+      "days_50m_100pct": 0.51,
+      "days_50m_20pct": 2.6
+    },
+    {
+      "profile": "slh_dsa_128s",
+      "tx_bytes": 8068,
+      "egress_Mbps_at_1500tps": 1936.3,
+      "tps_under_1gbps_cap": 774.7,
+      "archive_TB_yr_at_1500tps": 381.6,
+      "days_50m_100pct": 0.75,
+      "days_50m_20pct": 3.7
+    }
+  ],
+  "l2_rollups": [
+    {
+      "profile": "classical",
+      "opt_da_B_per_tx": 120,
+      "opt_tps": 1274.3,
+      "zk_da_B_per_tx": 70.0,
+      "zk_tps": 2184.5,
+      "zk_advantage_x": 1.7
+    },
+    {
+      "profile": "fn_dsa_512",
+      "opt_da_B_per_tx": 1618,
+      "opt_tps": 94.5,
+      "zk_da_B_per_tx": 70.0,
+      "zk_tps": 2184.5,
+      "zk_advantage_x": 23.1
+    },
+    {
+      "profile": "ml_dsa_65",
+      "opt_da_B_per_tx": 5316,
+      "opt_tps": 28.8,
+      "zk_da_B_per_tx": 70.0,
+      "zk_tps": 2184.5,
+      "zk_advantage_x": 75.9
+    },
+    {
+      "profile": "hybrid",
+      "opt_da_B_per_tx": 5416,
+      "opt_tps": 28.2,
+      "zk_da_B_per_tx": 70.0,
+      "zk_tps": 2184.5,
+      "zk_advantage_x": 77.4
+    },
+    {
+      "profile": "slh_dsa_128s",
+      "opt_da_B_per_tx": 7943,
+      "opt_tps": 19.3,
+      "zk_da_B_per_tx": 70.0,
+      "zk_tps": 2184.5,
+      "zk_advantage_x": 113.5
+    }
+  ],
+  "mitigations": {
+    "raw_ml_dsa_65_B": 5371,
+    "batch_10x_B_per_transfer": 636.1,
+    "batch_10x_leverage": 8.44,
+    "registry_single_tx_B": 3423,
+    "registry_ml_dsa_witness_saving_pct": 37.0,
+    "registry_fn_dsa_witness_saving_pct": 57.1,
+    "registry_100m_accounts_state_GB": 195.2,
+    "stark_agg_1000tx_B": 210,
+    "stark_agg_leverage": 25.6,
+    "stark_crossover_ml_dsa_txs": 20,
+    "stark_crossover_fn_dsa_txs": 64,
+    "l2_zk_witness_strip_B": 70.0,
+    "l2_zk_leverage": 76.7,
+    "hybrid_sunset_saving_B": 100
+  }
+}
+
+[exit code: 0]
