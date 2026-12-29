@@ -1,0 +1,7 @@
+Watch-only pool: 1000 hashes = 32,000 bytes (32 KB)
+{'algo': 'ML-DSA-65', 'envelope_bytes': 5527, 'short_apdu_chunks_255B': 22, 'animated_qr_frames_400B': 14, 'fits_32KB_se_streaming': True, 'warnings': ['REQUIRES_STREAMING_MATRIX_EXPANSION']}
+{'algo': 'FN-DSA-512', 'envelope_bytes': 1829, 'short_apdu_chunks_255B': 8, 'animated_qr_frames_400B': 5, 'fits_32KB_se_streaming': True, 'warnings': ['REQUIRES_STREAMING_MATRIX_EXPANSION', 'HIGH_FPU_SIDE_CHANNEL_RISK_ON_SE']}
+{'algo': 'SLH-DSA-128s', 'envelope_bytes': 8154, 'short_apdu_chunks_255B': 32, 'animated_qr_frames_400B': 21, 'fits_32KB_se_streaming': True, 'warnings': []}
+{'algo': 'XMSS-SHA2_20', 'envelope_bytes': 3150, 'short_apdu_chunks_255B': 13, 'animated_qr_frames_400B': 8, 'fits_32KB_se_streaming': True, 'warnings': ['BLOCKED_ON_CONSUMER_SE_SP800_208_REQUIRES_HSM_L3']}
+
+[exit code: 0]

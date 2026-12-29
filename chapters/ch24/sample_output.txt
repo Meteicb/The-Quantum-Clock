@@ -14,4 +14,31 @@ Tier 4 (Production PQ-Ready) count : 0
 Weakest-Link Capped chains         : Aptos, Ethereum
 Stale evidence (> 90d) chains     : 0
 
+=== EVIDENCE PROVENANCE (two independent sources per chain) ===
+QRL (total 76, checked 2026-12-27):
+    Source 1 (official)    [ref 21] https://www.theqrl.org/blog/celebrating-8-years/
+    Source 2 (independent) [ref 15] https://hadamard.com/post-quantum-tracker/qrl/
+Algorand (total 68, checked 2026-12-27):
+    Source 1 (official)    [ref 22] https://algorand.co/blog/algorand-v5.0.0-is-here.-heres-what-it-means-for-you
+    Source 2 (independent) [ref  6] https://pqtracker.xyz/chains/algorand/
+Sui (total 65, checked 2026-12-27):
+    Source 1 (official)    [ref  7] https://www.sui.io/blog/post-quantum-signatures-mainnet
+    Source 2 (independent) [ref  8] https://pqtracker.xyz/chains/sui/
+NEAR (total 64, checked 2026-12-27):
+    Source 1 (official)    [ref 23] https://github.com/near/NEPs/blob/master/neps/nep-0645.md
+    Source 2 (independent) [ref 13] https://pqtracker.xyz/chains/near/
+Aptos (total 66, checked 2026-12-27):
+    Source 1 (official)    [ref 24] https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-137-post-quantum-aptos-accounts-via-slh-dsa-sha2-128s.md
+    Source 2 (independent) [ref  9] https://pqtracker.xyz/chains/aptos/
+Ethereum (total 61, checked 2026-12-27):
+    Source 1 (official)    [ref  1] https://pq.ethereum.org/plan/
+    Source 2 (independent) [ref  2] https://pqtracker.xyz/chains/ethereum/
+Solana (total 52, checked 2026-12-27):
+    Source 1 (official)    [ref 11] https://solana.com/news/post-quantum-update-december-14
+    Source 2 (independent) [ref 12] https://pqtracker.xyz/chains/solana/
+Bitcoin (total 37, checked 2026-12-27):
+    Source 1 (official)    [ref 25] https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki
+    Source 2 (independent) [ref  5] https://pqtracker.xyz/chains/bitcoin/
+Chains without two recorded sources: 0
+
 [exit code: 0]

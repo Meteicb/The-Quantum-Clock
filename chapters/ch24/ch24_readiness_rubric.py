@@ -121,6 +121,70 @@ CHAINS_2026_12_27: List[ChainAssessment] = [
 ]
 
 
+# Evidence provenance for every scored chain (book rule: at least two independent sources).
+# source_1 = official project source (blog, release note, protocol proposal, or official repository)
+# source_2 = independent tracker or report
+# ref ids match the numbered reference list of Chapter 24.
+EVIDENCE_SOURCES = {
+    "QRL": {
+        "source_1": {"ref": 21, "title": "The QRL - Eight Years of Building the Quantum-Safe Future (official blog)",
+                     "url": "https://www.theqrl.org/blog/celebrating-8-years/"},
+        "source_2": {"ref": 15, "title": "Hadamard Post-Quantum Tracker - QRL",
+                     "url": "https://hadamard.com/post-quantum-tracker/qrl/"},
+        "checked": date(2026, 12, 27),
+    },
+    "Algorand": {
+        "source_1": {"ref": 22, "title": "Algorand - Algorand v5.0.0 Is Here (official blog)",
+                     "url": "https://algorand.co/blog/algorand-v5.0.0-is-here.-heres-what-it-means-for-you"},
+        "source_2": {"ref": 6, "title": "PQ Tracker - Algorand",
+                     "url": "https://pqtracker.xyz/chains/algorand/"},
+        "checked": date(2026, 12, 27),
+    },
+    "Sui": {
+        "source_1": {"ref": 7, "title": "Sui Foundation - Post-Quantum Signature Support on Sui Mainnet",
+                     "url": "https://www.sui.io/blog/post-quantum-signatures-mainnet"},
+        "source_2": {"ref": 8, "title": "PQ Tracker - Sui",
+                     "url": "https://pqtracker.xyz/chains/sui/"},
+        "checked": date(2026, 12, 27),
+    },
+    "NEAR": {
+        "source_1": {"ref": 23, "title": "NEAR Protocol - NEP-645 ML-DSA-65 Post-Quantum Transaction Signatures",
+                     "url": "https://github.com/near/NEPs/blob/master/neps/nep-0645.md"},
+        "source_2": {"ref": 13, "title": "PQ Tracker - NEAR",
+                     "url": "https://pqtracker.xyz/chains/near/"},
+        "checked": date(2026, 12, 27),
+    },
+    "Aptos": {
+        "source_1": {"ref": 24, "title": "Aptos Foundation - AIP-137 Post-quantum accounts via SLH-DSA-SHA2-128s",
+                     "url": "https://github.com/aptos-foundation/AIPs/blob/main/aips/aip-137-post-quantum-aptos-accounts-via-slh-dsa-sha2-128s.md"},
+        "source_2": {"ref": 9, "title": "PQ Tracker - Aptos",
+                     "url": "https://pqtracker.xyz/chains/aptos/"},
+        "checked": date(2026, 12, 27),
+    },
+    "Ethereum": {
+        "source_1": {"ref": 1, "title": "Ethereum Foundation Post-Quantum Team - PQAI27 plan",
+                     "url": "https://pq.ethereum.org/plan/"},
+        "source_2": {"ref": 2, "title": "PQ Tracker - Ethereum",
+                     "url": "https://pqtracker.xyz/chains/ethereum/"},
+        "checked": date(2026, 12, 27),
+    },
+    "Solana": {
+        "source_1": {"ref": 11, "title": "Solana Foundation - Post-Quantum Update: December 14",
+                     "url": "https://solana.com/news/post-quantum-update-december-14"},
+        "source_2": {"ref": 12, "title": "PQ Tracker - Solana",
+                     "url": "https://pqtracker.xyz/chains/solana/"},
+        "checked": date(2026, 12, 27),
+    },
+    "Bitcoin": {
+        "source_1": {"ref": 25, "title": "Bitcoin BIPs - BIP-360 Pay to Merkle Root (official repository)",
+                     "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki"},
+        "source_2": {"ref": 5, "title": "PQ Tracker - Bitcoin",
+                     "url": "https://pqtracker.xyz/chains/bitcoin/"},
+        "checked": date(2026, 12, 27),
+    },
+}
+
+
 def main() -> None:
     print(f"=== Post-Quantum Chain Readiness Rubric (Snapshot: {SNAPSHOT_DATE.isoformat()}) ===")
     header = f"{'Chain':<10} {'Exp':>3} {'Rdm':>3} {'Std':>3} {'Tlg':>3} {'Gov':>3} | {'Tot':>3} | {'Raw':>3} -> {'Eff':>3} | {'Capped?':<7} | {'Weakest'}"
@@ -151,6 +215,17 @@ def main() -> None:
     print(f"Tier 4 (Production PQ-Ready) count : {len(tier4_chains)}")
     print(f"Weakest-Link Capped chains         : {', '.join(capped_chains)}")
     print(f"Stale evidence (> {MAX_EVIDENCE_AGE_DAYS}d) chains     : {len(stale_chains)}")
+
+    print()
+    print("=== EVIDENCE PROVENANCE (two independent sources per chain) ===")
+    for c in CHAINS_2026_12_27:
+        ev = EVIDENCE_SOURCES[c.name]
+        assert ev["source_1"]["url"] != ev["source_2"]["url"]
+        print(f"{c.name} (total {c.total_score()}, checked {ev['checked'].isoformat()}):")
+        print(f"    Source 1 (official)    [ref {ev['source_1']['ref']:>2}] {ev['source_1']['url']}")
+        print(f"    Source 2 (independent) [ref {ev['source_2']['ref']:>2}] {ev['source_2']['url']}")
+    missing = [c.name for c in CHAINS_2026_12_27 if c.name not in EVIDENCE_SOURCES]
+    print(f"Chains without two recorded sources: {len(missing)}")
 
 
 if __name__ == "__main__":

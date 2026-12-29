@@ -6,6 +6,8 @@ This repository holds the executable models, captured outputs, figure manifests,
 
 Data snapshot: 27 December 2026.
 
+> **Living Updates & Scientific Errata:** annual updates and confirmed corrections are published on the [Living Updates & Scientific Errata](LIVING-UPDATES.md) page.
+
 ## How to run the scripts
 
 All scripts use Python 3 and only the standard library.
@@ -38,10 +40,10 @@ The Chapter 31 scenario model is an illustrative stress-test and risk-budgeting 
 | [12](chapters/ch12/) | Cryptographic Trade-offs for Blockchains | Part III - Post-Quantum Cryptography | - |
 | [13](chapters/ch13/) | Anatomy of a Post-Quantum Layer 1 | Part IV - Building a Post-Quantum Blockchain from Scratch | - |
 | [14](chapters/ch14/) | Accounts, Addresses, and Transactions | Part IV - Building a Post-Quantum Blockchain from Scratch | - |
-| [15](chapters/ch15/) | Blocks, State, and Network Propagation | Part IV - Building a Post-Quantum Blockchain from Scratch | - |
+| [15](chapters/ch15/) | Blocks, State, and Network Propagation | Part IV - Building a Post-Quantum Blockchain from Scratch | `ch15_block_propagation_budget.py` |
 | [16](chapters/ch16/) | Consensus, Validators, and Randomness | Part IV - Building a Post-Quantum Blockchain from Scratch | `ch16_consensus_guard.py` |
 | [17](chapters/ch17/) | Smart Contracts, Precompiles, and Layer 2 | Part IV - Building a Post-Quantum Blockchain from Scratch | - |
-| [18](chapters/ch18/) | Bridges, Oracles, Custody Infrastructure, and Wallets | Part IV - Building a Post-Quantum Blockchain from Scratch | - |
+| [18](chapters/ch18/) | Bridges, Oracles, Custody Infrastructure, and Wallets | Part IV - Building a Post-Quantum Blockchain from Scratch | `ch18_pq_wallet_hd_envelope.py` |
 | [19](chapters/ch19/) | Crypto-Agility and Hybrid Signatures | Part V - Migration Strategies and Playbooks | `ch19_hybrid_combiner.py` |
 | [20](chapters/ch20/) | Wallets, Custody, and Key Rotation | Part V - Migration Strategies and Playbooks | `ch20_custody_sweep_planner.py` |
 | [21](chapters/ch21/) | Forks, Dormant Coins, and Governance | Part V - Migration Strategies and Playbooks | `ch21_sunset_fork_simulator.py` |
@@ -61,6 +63,7 @@ The Chapter 31 scenario model is an illustrative stress-test and risk-budgeting 
 
 - `chapters/ch01` ... `chapters/ch32`: per-chapter README, scripts, sample outputs, and diagram manifests
 - `CHANGELOG.md`: release history
+- `LIVING-UPDATES.md`: Living Updates & Scientific Errata page (baseline snapshot, annual updates, update log)
 - `ERRATA.md`: scientific corrections and how to submit one
 - `LICENSE`: MIT license for the code
 
